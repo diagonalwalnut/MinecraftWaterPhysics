@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "wp:real_water_bucket"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:water_bucket"
+      },
+      {
+        "item": "minecraft:prismarine_shard"
+      }
+    ],
+    "result": {
+      "item": "wp:real_water_bucket"
+    }
+  }
+}
