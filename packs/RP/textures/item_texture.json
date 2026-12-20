@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "waterphysics",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "wp_real_water_bucket": {
+      "textures": "textures/items/real_water_bucket"
+    }
+  }
+}

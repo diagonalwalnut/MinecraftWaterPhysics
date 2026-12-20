@@ -1,0 +1,17 @@
+{
+  "name": "minecraft-water-physics",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minecraft Bedrock add-on: more fluid water and a finite Real Water block",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "esbuild src/main.ts --bundle --format=esm --target=es2020 --external:@minecraft/server --outfile=packs/BP/scripts/main.js",
+    "package": "npm run build && node tools/package.mjs",
+    "check": "npm run typecheck && npm run build && node tools/validate-json.mjs"
+  },
+  "devDependencies": {
+    "@minecraft/server": "2.12.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  }
+}
