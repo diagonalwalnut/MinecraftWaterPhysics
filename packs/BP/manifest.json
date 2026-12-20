@@ -1,11 +1,19 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Water Physics BP",
-    "description": "Makes water feel more fluid and adds Real Water, a finite flowing water block.",
+    "name": "Water Physics (Behavior)",
+    "description": "Version 0.1.0. Currents, splashes and Real Water, a finite flowing water block. Requires the Water Physics resource pack.",
     "uuid": "610ac3b2-0dc1-4242-9445-bf47a471c79e",
-    "version": [0, 1, 0],
-    "min_engine_version": [1, 21, 100]
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
   },
   "modules": [
     {
@@ -13,11 +21,25 @@
       "language": "javascript",
       "uuid": "cfb0bb58-2cd9-4bc3-b5f8-525f80f17da4",
       "entry": "scripts/main.js",
-      "version": [0, 1, 0]
+      "version": [
+        0,
+        1,
+        0
+      ]
     }
   ],
   "dependencies": [
-    { "module_name": "@minecraft/server", "version": "2.12.0" },
-    { "uuid": "53f63230-892a-491d-9a93-fb6ef0f79034", "version": [0, 1, 0] }
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "uuid": "53f63230-892a-491d-9a93-fb6ef0f79034",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
   ]
 }

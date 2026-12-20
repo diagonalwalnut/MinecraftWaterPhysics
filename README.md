@@ -17,15 +17,28 @@ A Minecraft Bedrock add-on that makes water feel more like real water. Single pl
 - Swimming and drowning are faked: buoyancy, hold jump to swim up, an air meter on the action bar when your head is under.
 - It never changes vanilla water, and vanilla water can't flow into it.
 
+## Download
+
+The newest version is always at [diagonalwalnut.com/download/water-physics](https://diagonalwalnut.com/download/water-physics/), which points at [`releases/latest/download/WaterPhysics.mcaddon`](https://github.com/diagonalwalnut/MinecraftWaterPhysics/releases/latest/download/WaterPhysics.mcaddon). Prebuilt files for the current version are also committed in [`releases/`](releases/): `WaterPhysics_vX.Y.Z.mcaddon` imports both packs, and the `.mcpack` files are the packs separately.
+
+Double-click the `.mcaddon`, then turn on *Water Physics* under Behavior Packs and Resource Packs for your world. Needs Bedrock 26.70 or newer.
+
+## Versioning and releases
+
+The version lives in `VERSION` and shows in each pack's description in Minecraft's pack list (*Version 0.1.0. ...*). In-game pack names never change, because a new name makes Minecraft treat it as a different add-on; only the download file names carry the version.
+
+To release: bump `VERSION` in your PR and run `npm run release`, which stamps the version into both manifests and rebuilds the files in `releases/`. When the PR merges to `main`, the Release workflow publishes GitHub Release `vX.Y.Z` with the files attached, including the fixed-name `WaterPhysics.mcaddon` that the website links to. If `VERSION` was not bumped, no new release is made.
+
 ## Build
 
 ```
 npm install
 npm run check     # type check, bundle, validate pack JSON
-npm run package   # writes dist/WaterPhysics.mcaddon
+npm run package   # writes dist/WaterPhysics_vX.Y.Z.mcaddon and .mcpack files
+npm run release   # same, and copies them into releases/
 ```
 
-Open `dist/WaterPhysics.mcaddon` on the device to import it, then enable both packs on a world.
+Open the `.mcaddon` on the device to import it, then enable both packs on a world.
 
 ## Layout
 

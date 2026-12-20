@@ -1,16 +1,39 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Water Physics RP",
-    "description": "Visuals for Water Physics: Real Water, splashes, mist and clearer water fog.",
+    "name": "Water Physics (Resources)",
+    "description": "Version 0.1.0. Textures, particles and clearer water fog for the Water Physics add-on.",
     "uuid": "53f63230-892a-491d-9a93-fb6ef0f79034",
-    "version": [0, 1, 0],
-    "min_engine_version": [1, 21, 100]
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
   },
   "modules": [
-    { "type": "resources", "uuid": "e6e47676-f73b-498c-9c4c-4e6176bd6236", "version": [0, 1, 0] }
+    {
+      "type": "resources",
+      "uuid": "e6e47676-f73b-498c-9c4c-4e6176bd6236",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
   ],
   "dependencies": [
-    { "uuid": "610ac3b2-0dc1-4242-9445-bf47a471c79e", "version": [0, 1, 0] }
+    {
+      "uuid": "610ac3b2-0dc1-4242-9445-bf47a471c79e",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
   ]
 }
